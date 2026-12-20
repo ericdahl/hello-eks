@@ -52,8 +52,8 @@ resource "aws_eks_node_group" "default" {
 
   ami_type = "AL2023_x86_64_STANDARD"
 
-   remote_access {
-     ec2_ssh_key               = aws_key_pair.default.key_name
-     source_security_group_ids = [aws_security_group.jumphost.id]
-   }
+  remote_access {
+    ec2_ssh_key               = aws_key_pair.default.key_name
+    source_security_group_ids = [aws_security_group.jumphost.id]
+  }
 }
