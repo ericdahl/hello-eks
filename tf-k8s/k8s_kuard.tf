@@ -1,4 +1,4 @@
-resource "kubernetes_deployment" "kuard" {
+resource "kubernetes_deployment_v1" "kuard" {
 
   metadata {
     name = "kuard"
@@ -45,7 +45,7 @@ resource "kubernetes_deployment" "kuard" {
   }
 }
 
-resource "kubernetes_service" "kuard_nodeport" {
+resource "kubernetes_service_v1" "kuard_nodeport" {
 
   metadata {
     name = "kuard"
